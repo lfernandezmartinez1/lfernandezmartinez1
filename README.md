@@ -1,4 +1,8 @@
-## Hi there 👋
+# Hola, soc la Laura 👋
+
+Sóc desenvolupadora front-end i estudiant d'Enginyeria Informàtica a la UOC. Aquest és el meu racó per als projectes de la universitat.
+
+🛠️ **Amb què treballo:** HTML, CSS, JavaScript, Vue i aprenent PHP i SQL
 
 <!--
 **lfernandezmartinez1/lfernandezmartinez1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
